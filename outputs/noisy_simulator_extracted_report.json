@@ -1,0 +1,15 @@
+{
+    "total_bits": 8145,
+    "zeros": 4070,
+    "ones": 4075,
+    "zero_percentage": 49.969,
+    "one_percentage": 50.031,
+    "shannon_entropy_bits_per_bit": 1.0,
+    "chi_square_statistic": 0.003069367710251688,
+    "chi_square_p_value": 0.9558183024107856,
+    "runs_count": 4130,
+    "runs_z_score": 1.241112669046746,
+    "runs_p_value": 0.21456413003559505,
+    "chi_square_interpretation_at_0.05": "No significant imbalance detected",
+    "runs_interpretation_at_0.05": "No significant departure from independence detected"
+}
