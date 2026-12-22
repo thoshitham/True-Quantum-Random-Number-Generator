@@ -1,0 +1,12 @@
+QRNG_Project_11/
+|-- main.py
+|-- qrng_circuit.py
+|-- stats_validator.py
+|-- post_processor.py
+|-- classical_baseline.py
+|-- visualizer.py
+|-- requirements.txt
+|-- README.md
+|-- .gitignore
+|-- PROJECT_STRUCTURE.txt
+\-- outputs/                 (created automatically when you run main.py)
