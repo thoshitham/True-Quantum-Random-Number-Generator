@@ -1,4 +1,4 @@
-# Project 11: Quantum Random Number Generator (QRNG) & Statistical Tester
+# Quantum Random Number Generator (QRNG) & Statistical Tester
 
 ## Project overview
 This project builds a Python application that generates binary samples with Qiskit Aer, compares them with a classical Python pseudorandom baseline, evaluates statistical properties, models selected noise effects, and demonstrates Von Neumann post-processing.
